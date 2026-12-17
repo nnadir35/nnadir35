@@ -1,24 +1,25 @@
+<div align="center">
+
 # Nadircan Alkış
 
-**Software Engineer · Backend, Mobile & Applied AI**  
-İzmir, Türkiye
+**Software Engineer · Backend, Mobile & Applied AI**
 
-I build APIs with Python and TypeScript and ship Flutter apps for iOS and Android. My work spans the full release cycle, from designing PostgreSQL schemas to deploying services with Docker and publishing mobile updates.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-007F73?style=flat&logo=fastapi&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-265FA5?style=flat&logo=typescript&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-BF214A?style=flat&logo=nestjs&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-126BA6?style=flat&logo=flutter&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-365A79?style=flat&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1665A7?style=flat&logo=docker&logoColor=white)
 
-For my master’s research, I study how vector database choice affects retrieval speed and accuracy as document collections grow.
+</div>
+
+I build APIs in Python and TypeScript and ship Flutter apps for iOS and Android. For my master’s research, I study how vector search speed and accuracy change as document collections grow.
 
 ## Selected projects
 
-### [RAG Vector DB Benchmark](https://github.com/nnadir35/rag-vector-db-benchmark)
+| Project | What I built |
+| :--- | :--- |
+| **[RAG Vector DB Benchmark](https://github.com/nnadir35/rag-vector-db-benchmark)** | A Python framework that compares **six search backends** on the same queries. It separates search latency from end-to-end retrieval time and measures Recall@k, nDCG and MRR. |
+| **[Real Estate AI Assistant](https://github.com/nnadir35/real_estate_ai_project)** | A **Turkish and English** chat app for property listings. Agents upload PDFs, and a FastAPI service retrieves relevant passages from ChromaDB for Claude to answer questions. |
 
-How much faster can a search get without losing relevant results? I built a Python framework to compare six vector search backends on the same queries. It measures search latency separately from end-to-end retrieval time and reports Recall@k, nDCG and MRR.
+## Shipping mobile apps
 
-### [Real Estate AI Assistant](https://github.com/nnadir35/real_estate_ai_project)
+I’ve taken a Flutter marketplace app from PostgreSQL schema design through Docker deployment and app store releases. It supports SMS verification, push notifications and in-app purchases.
 
-Real estate agents upload property listings as PDFs. Customers can then ask questions in Turkish or English. I built the React chat interface, a FastAPI gateway and a retrieval service that finds relevant passages in ChromaDB and passes them to Claude.
-
-## Mobile & backend work
-
-I’ve shipped a Flutter marketplace app with SMS verification, push notifications and in-app purchases. On the backend, I implemented server-side purchase verification and made crediting idempotent so that retries can’t credit the same purchase twice.
-
-**Core tools** · Python, FastAPI, TypeScript, NestJS, Dart, Flutter, PostgreSQL, Redis, Docker
+> **How I handle payment retries**  
+> The backend verifies each purchase and credits it only once, even if the app resends the transaction after a connection drops.
